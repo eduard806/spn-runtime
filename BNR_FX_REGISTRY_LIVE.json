@@ -14,7 +14,7 @@
  },
  "coverage": {
   "first_publication_date": "2026-08-17",
-  "last_publication_date": "2026-12-18",
+  "last_publication_date": "2026-12-21",
   "complete_archive": false
  },
  "records": {
@@ -457,6 +457,11 @@
    "rate": 5.3491,
    "official_source_url": "https://curs.bnr.ro/nbrfxrates10days.xml",
    "official_source_label": "BNR — curs de referință publicat 18.12.2026 (releu GitHub)"
+  },
+  "2026-12-21": {
+   "rate": 5.3493,
+   "official_source_url": "https://curs.bnr.ro/nbrfxrates10days.xml",
+   "official_source_label": "BNR — curs de referință publicat 21.12.2026 (releu GitHub)"
   }
  },
  "governance": {
@@ -469,6 +474,6 @@
  },
  "integrity": {
   "algorithm": "sha256-canonical-json",
-  "sha256": "5ca04de9fc30771e36710a25b7642c3f110007b8e34dfe4e4bb83ca29f6b4e4f"
+  "sha256": "85f5d195d2f2c2830394e0a56a2271b24596692f91d31451cf9c94f94749ca6b"
  }
 }
